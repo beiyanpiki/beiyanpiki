@@ -10,14 +10,10 @@
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<!-- Uncomment once beiyanpiki/github-stats has generated both SVGs.
-
 ![GitHub overview](https://github.com/beiyanpiki/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
 ![GitHub overview](https://github.com/beiyanpiki/github-stats/blob/generated/overview.svg#gh-light-mode-only)
 ![Language breakdown](https://github.com/beiyanpiki/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![Language breakdown](https://github.com/beiyanpiki/github-stats/blob/generated/languages.svg#gh-light-mode-only)
-
--->
 
 ## Projects
 
