@@ -21,5 +21,5 @@
 
 ## Projects
 
-- [Area Zero (第零区观测站)](https://areazero.gg/) — Card search and deck analysis for competitive Pokémon TCG players in the Simplified Chinese format.
+- [AREAZERO.GG](https://areazero.gg/) - Card search and deck analysis for competitive Pokémon TCG players in the Simplified Chinese format.
 - [pir](https://github.com/beiyanpiki/pir) — An AI code review tool that independently checks potential findings and remembers past review decisions.
