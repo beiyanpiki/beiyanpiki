@@ -5,7 +5,7 @@
 - 2× ICPC regional bronze medalist.
 - Research interests: adversarial graph learning and formal verification.
 
-[About & publications](https://i.mik.moe/) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Abeiyanpiki+sort%3Aupdated-desc&type=pullrequests)
+[About & publications](https://i.mik.moe/) · [Blog](https://mik.moe) · [areazero.gg](https://areazero.gg)
 
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
