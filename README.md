@@ -8,8 +8,8 @@
 [About & publications](https://i.mik.moe/) · [Blog](https://mik.moe) · [AREAZERO.GG](https://areazero.gg)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=beiyanpiki&amp;show_icons=true&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER&amp;theme=dark">
-  <img alt="GitHub Stats" src="https://github-readme-stats-one-bice.vercel.app/api?username=beiyanpiki&amp;show_icons=true&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=beiyanpiki&amp;theme=dark">
+  <img alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=beiyanpiki">
 </picture>
 
 ## Projects
