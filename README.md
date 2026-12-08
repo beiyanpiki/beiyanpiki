@@ -7,10 +7,8 @@
 
 [About & publications](https://i.mik.moe/) · [Blog](https://mik.moe) · [AREAZERO.GG](https://areazero.gg)
 
-![GitHub overview](https://github.com/beiyanpiki/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
-![GitHub overview](https://github.com/beiyanpiki/github-stats/blob/generated/overview.svg#gh-light-mode-only)
-![Language breakdown](https://github.com/beiyanpiki/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
-![Language breakdown](https://github.com/beiyanpiki/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+![GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=beiyanpiki&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER#gh-light-mode-only)
+![GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=beiyanpiki&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&theme=dark#gh-dark-mode-only)
 
 ## Projects
 
