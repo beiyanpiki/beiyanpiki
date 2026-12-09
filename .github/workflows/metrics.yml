@@ -17,5 +17,4 @@ jobs:
           user: beiyanpiki
           template: classic
           filename: github-metrics.svg
-          use_prebuilt_image: "no"
           verify: "yes"
